@@ -34,7 +34,7 @@ Welcome to the cards2-server wiki!
   * [Summon](https://github.com/zorlu/cards2-server/wiki/Spell#summon)
   * [Swap Hp/Dp](https://github.com/zorlu/cards2-server/wiki/Spell#swap-hpdp)
   * [Switch side](https://github.com/zorlu/cards2-server/wiki/Spell#switch-side)
-  * [Transform](https://github.com/zorlu/cards2-server/wiki/Spell#transform)
+  * [Transform](/zorlu/cards2-server/wiki/Spell#transform)
 
 * [Dungeon]()
 * [Dungeon Stages]()
@@ -48,5 +48,5 @@ Welcome to the cards2-server wiki!
   * [Creature with add-buff spell]()
   * [Unique creature card]() (like Hearthstone's C'Thun)
 * [Third Party]()
-  * [Random Name Generator]()
+  * [Random Name Generator](/zorlu/cards2-server/wiki/Random-Name-Generator)
   * [Random Card Portrait Generator]()
