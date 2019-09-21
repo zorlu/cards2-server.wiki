@@ -7,6 +7,8 @@ Welcome to the cards2-server wiki!
 * [Hand](https://github.com/zorlu/cards2-server/wiki/Hand)
 * [Ground](https://github.com/zorlu/cards2-server/wiki/Ground)
 * [Graveyard](https://github.com/zorlu/cards2-server/wiki/Graveyard)
+* [Game Object](https://github.com/zorlu/cards2-server/wiki/Graveyard)
+* [Server - Client Communication](https://github.com/zorlu/cards2-server/wiki/Communication)
 * [Card](https://github.com/zorlu/cards2-server/wiki/Card)
   * [Creature Cards](https://github.com/zorlu/cards2-server/wiki/Card#creature-cards)
       * [Features]()
