@@ -52,7 +52,7 @@ You can use django's admin panel to create/edit/delete card and spells http://12
     ...
     card.type = "spell"
     card.save()
-    card.spells.append(spell)  # ManyToManyField
+    card.spells.add(spell)  # ManyToManyField
 
 ## Card with multi spells
 
@@ -76,8 +76,8 @@ You can use django's admin panel to create/edit/delete card and spells http://12
     ...
     card.type = "creature"
     card.save()
-    card.spells.append(spell_1)
-    card.spells.append(spell_2)
+    card.spells.add(spell_1)
+    card.spells.add(spell_2)
 
 ## Card with Aura spell
 
@@ -103,4 +103,74 @@ You can use django's admin panel to create/edit/delete card and spells http://12
     ...
     card.type = "creature"
     card.save()
-    card.spells.append(main_spell)
+    card.spells.add(main_spell)
+
+## Card with summon spell
+
+    spell = Spell()
+    spell.spell_type = "summon"
+    spell.target_key = "owner"  # must be a player
+    spell.trigger_key = "destroy"  # destroy/deploy always points to "this card"
+    spell.desc = "Death: Summon a\n2/1 Primitive Bowman."
+    spell.summon = Card.objects.get(key="primitive-bowman")
+    spell.save()
+
+    ...
+    card.type = "creature"
+    card.save()
+    card.spells.add(spell)
+
+## Unique Card
+You can create a special creature cards like Hearthstone's C'Thun so you can make it a spell target wherever it is.
+
+For making this creature as a spell target, you must add it's key to SPELL_TARGET_KEYS in server.models.py (makemigrations and migrate ofcourse).
+`('unique:karamurat', "unique:karamurat - (My Kara Murat)"),` is an example usage for targeting unique creature.
+
+When you create your unique creature, its now time to create supporter creatures that enhances this unique creature.
+Lets create an example unique creature and it's supporters with spells.
+
+    # create unique creature
+    ...
+    card.type = "creature"
+    card.title = "Goddess Of The Light"
+    card.hp = 5
+    card.dp = 5
+    card.mana = 8
+    card.cardset = "set10"  # not important
+    card.save()  # this method will create slugified card.title as card.key
+
+in this point, you must add auto-generated card.key into the SPELL_TARGET_KEYS in server.models.py
+
+    # edit models.py
+    ...
+    ('unique:creature_goddess-of-the-light', "My Goddess Of The Light")
+    ('aura:owner', "aura:owner"), 
+    ...
+    manage.py makemigrations
+    manage.py migrate
+
+ok continue 
+
+    # supporter creature
+    supporter = Card()
+    supporter.type = "creature"
+    supporter.title = "Servant Of The Light"
+    supporter.hp = 2
+    supporter.dp = 1
+    supporter.mana = 2
+    supporter.cardset = "set10"
+    supporter.save()
+
+    # supporter creature's spell
+    spell = Spell()
+    spell.spell_type = "hpdp"
+    spell.target_key = "unique:creature_goddess-of-the-light"
+    spell.trigger_key = "deploy"
+    spell.desc = "Deploy: Give +2/+2 to your\nGoddess Of The Light (Wherever it is)"
+    spell.hp = 2
+    spell.dp = 2
+    spell.save()
+
+    supporter.spells.add(spell)
+
+So if you have Goddess Of The Light in your deck, hand, ground, graveyard doesn't matter, when you play Servant Of The Light your unique card gets +2/+2.
