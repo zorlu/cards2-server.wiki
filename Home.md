@@ -11,12 +11,12 @@ Welcome to the cards2-server wiki!
 * [Server - Client Communication](https://github.com/zorlu/cards2-server/wiki/Communication)
 * [Card](https://github.com/zorlu/cards2-server/wiki/Card)
   * [Creature Cards](https://github.com/zorlu/cards2-server/wiki/Card#creature-cards)
-      * [Features]()
-        * [Defender]()
-        * [Avenge Me]()
-        * [Together]()
-        * [Revenge +x]()
-        * [Sacrifice +x]()
+      * [Features](https://github.com/zorlu/cards2-server/wiki/Card#features)
+        * Defender
+        * Avenge Me
+        * Together
+        * Revenge +n
+        * Sacrifice +n
   * [Spell Cards]()
 * [Spell]()
   * [Aura]()
