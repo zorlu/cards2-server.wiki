@@ -17,7 +17,7 @@ Welcome to the cards2-server wiki!
         * Together
         * Revenge +n
         * Sacrifice +n
-  * [Spell Cards]()
+  * [Spell Cards](https://github.com/zorlu/cards2-server/wiki/Card#spell-cards)
 * [Spell]()
   * [Aura]()
   * [Buff Add]()
