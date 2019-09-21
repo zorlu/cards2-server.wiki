@@ -30,3 +30,56 @@ Increase/Decrease dp of the target. "dp" field is required. (negative value=decr
 
 Example:
 *Deploy: Give +2 Attack to a random friendly creature*
+
+### Draw
+Spell effect that whenever triggers a player draw card(s)
+
+Examples:
+
+* *Death: Draw two cards*
+* *Whenever this creature takes damage, draw a card*
+
+### Execute
+Calls card.kill() method and sends it to the graveyard.
+
+Examples:
+
+* *Death: Execute the destroyer of this card* (target is destroyer)
+* *Choose an enemy creature, execute it* (target is opponent:ground:selected)
+
+### Hp
+Increases hp of the target. a positive "hp" field is required.
+
+Example: *Give +1 health to a random friendly creature*
+
+### HpDp
+Increases health and attack of the target. positive "hp" and positive "dp" fiels are required.
+
+Examples:
+
+* *Deploy: Give +1/+1 to a friendly creature*
+* *Whenever this card reveives damage, give +1/+1 to adjacent creatures.*
+
+### Restore
+Restores a damaged creature's health. positive "amount" field is required.
+
+Example: *Deploy: Restore 3 Health to a random damaged friendly creature*
+
+### Return Hand
+Return a creature card from ground to owner's hand. (TODO: summoned cards must not be return to hand)
+
+Example: 
+
+* *Choose a creature, return it to owner's hand*
+* Funny example: *Aura: Whenever your opponent plays a creature card, return it to owner's hand* :)
+
+### Shuffle In Deck
+Puts a copy of the target card into player's deck.
+
+Example:
+
+* *Choose a creature, shuffle 2 copy of it into your deck*
+* *Death: Shuffle destroyer card into your deck*
+* *Death: Shuffle this card into your deck* (only transform can stop this madness :))
+
+### Summon
