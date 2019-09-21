@@ -15,4 +15,4 @@ Goes to the ground/battlefield after playing.
 
 * ### Spell Cards
   `models.Card.type == "spell"`
-Goes to the graveyard after playing.
+Goes to the graveyard after playing. Must contains at least one spell.
