@@ -68,7 +68,7 @@ Example: *Deploy: Restore 3 Health to a random damaged friendly creature*
 ### Return Hand
 Return a creature card from ground to owner's hand. (TODO: summoned cards must not be return to hand)
 
-Example: 
+Examples: 
 
 * *Choose a creature, return it to owner's hand*
 * Funny example: *Aura: Whenever your opponent plays a creature card, return it to owner's hand* :)
@@ -76,10 +76,38 @@ Example:
 ### Shuffle In Deck
 Puts a copy of the target card into player's deck.
 
-Example:
+Examples:
 
 * *Choose a creature, shuffle 2 copy of it into your deck*
 * *Death: Shuffle destroyer card into your deck*
 * *Death: Shuffle this card into your deck* (only transform can stop this madness :))
 
 ### Summon
+Creates and deploy card from nowhere. "amount" and "summon" fields are required.
+
+Examples:
+
+* *Whenever this card receives a damage, summon a 2/1 XX*
+* *Death: Fill your ground with 1/1 XX.*
+* *At the end of your turn, summon a 0/1 XX*
+
+### Swap HpDp
+Swaps target's health and attack. After this effect, if card's hp is zero, card dies.
+
+Example: *Swap Health and Attack of all enemy creatures* (target is opponent:ground:all)
+
+### Switch Side
+Also known as "Control / Steal" that changes the owner of card and moves to opposite ground.
+
+Examples:
+
+* *At the end of each turn, switch side.* 
+* *Take control of an enemy creature*
+
+### Transform
+Remove a card from the ground(remember slot) then create new card then summon it into same slot. "summon" field is required.
+
+Examples:
+
+* *Choose an enemy creature, Transform it into 0/1 XX*
+* *At the end of your turn, turn a random enemy creature into a 0/2 XX*
