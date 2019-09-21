@@ -1,14 +1,14 @@
 Welcome to the cards2-server wiki!
 
 **Table Of Contents**
-* [User]()
-* [Player]()
-* [Deck]()
-* [Hand]()
-* [Ground]()
-* [Graveyard]()
-* [Card]()
-  * [Creature Cards]()
+* [User](https://github.com/zorlu/cards2-server/wiki/User)
+* [Player](https://github.com/zorlu/cards2-server/wiki/Player)
+* [Deck](https://github.com/zorlu/cards2-server/wiki/Deck)
+* [Hand](https://github.com/zorlu/cards2-server/wiki/Hand)
+* [Ground](https://github.com/zorlu/cards2-server/wiki/Ground)
+* [Graveyard](https://github.com/zorlu/cards2-server/wiki/Graveyard)
+* [Card](https://github.com/zorlu/cards2-server/wiki/Card)
+  * [Creature Cards](https://github.com/zorlu/cards2-server/wiki/Card#creature-cards)
       * [Features]()
         * [Defender]()
         * [Avenge Me]()
