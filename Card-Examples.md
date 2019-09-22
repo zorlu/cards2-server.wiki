@@ -146,8 +146,10 @@ in this point, you must add auto-generated card.key into the SPELL_TARGET_KEYS i
     ('unique:creature_goddess-of-the-light', "My Goddess Of The Light")
     ('aura:owner', "aura:owner"), 
     ...
-    manage.py makemigrations
-    manage.py migrate
+
+manage.py makemigrations
+
+manage.py migrate
 
 ok continue 
 
